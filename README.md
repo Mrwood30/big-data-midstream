@@ -15,6 +15,7 @@ Aquí guardo los trabajos que hice en la materia sobre un mismo tema: cómo se u
 |---|---|---|
 | [`tarea1-analisis-sector/`](tarea1-analisis-sector/) | Análisis de aplicaciones de Big Data en el sector transporte (ductos) | Documento LaTeX en formato IEEE |
 | [`tarea2-nube-gcp/`](tarea2-nube-gcp/) | Almacenamiento y procesamiento en la nube con datos públicos de ductos | Notebook de Jupyter (Google Colab) |
+| [`tarea3-pyspark-demanda/`](tarea3-pyspark-demanda/) | Análisis de la demanda con PySpark: consultas, rendimiento y variables para un modelo de predicción | Notebook de Jupyter (Google Colab) |
 
 ---
 
