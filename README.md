@@ -16,6 +16,7 @@ Aquí guardo los trabajos que hice en la materia sobre un mismo tema: cómo se u
 | [`tarea1-analisis-sector/`](tarea1-analisis-sector/) | Análisis de aplicaciones de Big Data en el sector transporte (ductos) | Documento LaTeX en formato IEEE |
 | [`tarea2-nube-gcp/`](tarea2-nube-gcp/) | Almacenamiento y procesamiento en la nube con datos públicos de ductos | Notebook de Jupyter (Google Colab) |
 | [`tarea3-pyspark-demanda/`](tarea3-pyspark-demanda/) | Análisis de la demanda con PySpark: consultas, rendimiento y variables para un modelo de predicción | Notebook de Jupyter (Google Colab) |
+| [`unidad3-modelo-visualizacion/`](unidad3-modelo-visualizacion/) | Modelo de predicción con Spark MLlib, visualizaciones, tablas de demanda estimada y reflexión ética | Notebook de Jupyter (Google Colab) |
 
 ---
 
@@ -84,6 +85,28 @@ La **utilización** de cada ducto se calcula como **caudal / capacidad**. Si est
 4. Ejecutar las celdas en orden. La última borra el clúster para no gastar crédito.
 
 > En este repositorio **no hay claves ni credenciales**: la autenticación se hace en Colab con la cuenta de Google de cada persona.
+
+---
+
+## Tarea 3: Análisis de la demanda con PySpark
+
+Notebook de Colab que usa Spark en modo local con los mismos datos del CER (desde 2016):
+
+- **Lectura y transformación:** 18 archivos con formatos distintos unificados en **169.256 registros** y resumidos en **8.798 registros mensuales**.
+- **Consultas de demanda:** por producto, por ducto y por año, incluida la utilización de cada ducto.
+- **Rendimiento:** Parquet fue 4,6 veces más rápido que CSV, la caché aceleró 5,1 veces las consultas repetidas y usar 8 particiones fue 2,6 veces más rápido que 200.
+- **Variables para el modelo:** **6.332 registros** con la historia, la tendencia y el calendario de la demanda, más la variable a predecir (la demanda del mes siguiente).
+
+---
+
+## Unidad 3: Modelo de predicción, visualización y resultados
+
+Notebook de Colab que continúa el análisis de la tarea 3 con los mismos datos del CER:
+
+- **Modelo escalable:** regresión lineal con Spark MLlib que estima la demanda del mes siguiente (R² = 0,990).
+- **Visualizaciones:** serie de tiempo de la demanda, mapa de calor de la utilización por ducto y año, y ranking de productos.
+- **Tablas resumen:** demanda real vs. estimada por segmento (petróleo o gas), canal (producto o tipo de comercio) y temporada.
+- **Conclusiones y reflexión ética,** operativa y sostenible.
 
 ---
 
